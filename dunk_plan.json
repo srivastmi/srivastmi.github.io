@@ -2,9 +2,11 @@
   "meta": {
     "goal": "Dunk a basketball",
     "block": "Block 1 — Power, Speed & Lean (post-Napa off-season)",
-    "deadline": "2026-12-31",
-    "deadline_note": "Hard cutoff Dec 31 — or whenever you hit it first.",
-    "current": "Graze the rim",
+    "deadline": "2027-01-21",
+    "deadline_label": "the Jan 21 hard target",
+    "deadline_short": "Jan 21",
+    "deadline_note": "Dec 31 is the first real crack; Jan 21 is the hard line. ~6-week push off a clean re-ramp.",
+    "current": "Back from the trip — re-ramping",
     "gap": "~+6–8\" running vertical to control a ball over a 10-ft rim",
     "height": "5'11\"",
     "weight": "~163 lb",
@@ -15,7 +17,7 @@
       "Upper-body rebuild",
       "Lean recomp"
     ],
-    "note": "The off-season after Napa: endurance volume drops, which frees recovery for power + muscle. Running alone covers the cardio base — no bike or swim this block.",
+    "note": "The trip ran lighter than planned (a few runs, some pushups), so Dec 8 resumes with a careful re-ramp — not a cold max peak — then a 6-week vertical push. Jumps always FRESH; the ankle is cleared under load. Running covers the cardio base — no bike or swim this block.",
     "cardio": "2–3 runs/week (~15–20 mi) fully maintains your aerobic base — and one is your speed session, so cardio and the mile/5K goal are the same runs.",
     "trip": "India & Vietnam Nov 15 – Dec 6: equipment-light (bodyweight power + upper + running) and a planned diet break — eat the food."
   },
@@ -184,41 +186,44 @@
     },
     {
       "n": 7,
-      "block": "Dunk Peak",
+      "block": "Re-Ramp",
       "monday": "2026-12-07",
-      "stepback": false,
-      "tag": "peak · resume cut",
-      "focus": "Stop building, start expressing. Reactive plyo FRESH, heavy-but-brief strength, real rim attempts. Resume the cut (~0.5 lb/wk) — lighter = higher. Re-test vertical.",
+      "stepback": true,
+      "tag": "reintro · prime the tendons",
+      "focus": "Back from the trip. One week to wake up the spring before we load it hard — NO max depth jumps or all-out attempts yet. Re-test your standing reach + running vertical for a fresh baseline, rebuild tendon stiffness, and get strength moving again. Ankle's cleared, so progress fast, but earn each stage pain-free.",
       "days": [
         { "d": "Mon", "sessions": [
-          { "sport": "lower", "title": "Max strength — brief", "detail": "Heavy squat OR trap-bar 4×3 (~85–90%), low volume · step-downs 3×8/leg", "effort": "heavy", "dur": "35 min" }
+          { "sport": "plyo", "title": "Plyo — foundation (fresh)", "detail": "Pogo hops 4×20 · ankle hops · line hops · low box step-offs 3×5 (stick the landing). Wake up the tendons.", "effort": "fresh", "dur": "15 min" },
+          { "sport": "lower", "title": "Lower strength — re-entry", "detail": "Back squat 4×5 (build to moderate, leave 2 in the tank) · RDL 3×8 · Bulgarian split squat 3×8/leg · calf raise 3×12 · step-downs 3×8/leg", "effort": "moderate", "dur": "45 min" }
         ] },
         { "d": "Tue", "sessions": [
-          { "sport": "plyo", "title": "Reactive plyo (fresh CNS)", "detail": "Depth jumps 4×3 (knee bulletproof first) · approach 1-foot jumps to a target 5×3 · broad jumps 3×4", "effort": "fresh", "dur": "30 min" },
-          { "sport": "court", "title": "Rim attempts", "detail": "Practice the real dunk movement — approach + reach + finish", "effort": "—", "dur": "20 min" }
+          { "sport": "upper", "title": "Upper — push", "detail": "Bench/DB press 4×6–8 · OHP 3×8 · incline DB 3×10 · dips 3×AMRAP · lateral raise 3×15 · triceps 3×12", "effort": "—", "dur": "45 min" },
+          { "sport": "run", "title": "Easy run", "detail": "Rebuild the base after the trip", "effort": "Z2", "dur": "25–30 min" }
         ] },
         { "d": "Wed", "sessions": [
-          { "sport": "upper", "title": "Upper — maintenance", "detail": "Brief: pull-up 3×6 · OHP 3×6 · row 3×8", "effort": "—", "dur": "25 min" },
-          { "sport": "mobility", "title": "Mobility + easy jog", "detail": "Optional 20–30 min easy jog", "effort": "Z2", "dur": "20 min" }
+          { "sport": "jump", "title": "TEST — baseline vertical (fresh)", "detail": "Warm up, then measure: standing reach, max standing vert, max running vert (one-foot AND two-foot). Mark your best rim touch. This is the number we build from.", "effort": "max-but-brief", "dur": "30 min" }
         ] },
         { "d": "Thu", "sessions": [
-          { "sport": "jump", "title": "Power day (fresh)", "detail": "Trap-bar jumps 5×3 · single-leg box jumps 3×4/leg · bounds 3×20m", "effort": "fresh", "dur": "30 min" }
+          { "sport": "upper", "title": "Upper — pull", "detail": "Pull-up/weighted 4×6 · barbell row 4×8 · face pulls 3×15 · curls 3×12 · rear delts 3×15", "effort": "—", "dur": "45 min" },
+          { "sport": "mobility", "title": "Mobility", "detail": "Ankle/hip mobility — keep the cleared ankle happy", "effort": "—", "dur": "10 min" }
         ] },
-        { "d": "Fri", "sessions": [ { "sport": "rest", "title": "Rest / mobility", "detail": "Freshness is king in the peak", "effort": "—", "dur": "—" } ] },
+        { "d": "Fri", "sessions": [
+          { "sport": "plyo", "title": "Plyo — bilateral jumps (fresh)", "detail": "Countermovement jumps 4×4 · box jumps (jump UP, soft land) 4×4 · broad jumps 3×4. Submax, crisp, full recovery.", "effort": "fresh", "dur": "25 min" }
+        ] },
         { "d": "Sat", "sessions": [
-          { "sport": "court", "title": "Dunk practice", "detail": "Approach reps · rim attempts · ball control at the rim", "effort": "—", "dur": "45 min" },
-          { "sport": "run", "title": "Short speed", "detail": "Strides or 4–5×150m — keep legs sharp, not tired", "effort": "hard", "dur": "25 min" }
+          { "sport": "court", "title": "Technique — approach rhythm", "detail": "Dial the approach: 3–5 step run-up, long low penultimate step, arm swing. Reach/touch work — NOT max dunk attempts. Groove the movement.", "effort": "easy", "dur": "40 min" },
+          { "sport": "run", "title": "Easy run + strides", "detail": "20–25 min Z2 + 4×20s strides", "effort": "Z2", "dur": "30 min" }
         ] },
-        { "d": "Sun", "sessions": [ { "sport": "rest", "title": "Rest", "detail": "", "effort": "—", "dur": "—" } ] }
+        { "d": "Sun", "sessions": [ { "sport": "rest", "title": "Rest / mobility", "detail": "Recover — next week the intensity climbs.", "effort": "—", "dur": "—" } ] }
       ]
     },
     {
       "n": 8,
-      "block": "Dunk Peak",
+      "block": "Build",
       "monday": "2026-12-14",
       "stepback": false,
-      "tag": "peak",
-      "focus": "Keep expressing power on fresh legs. Lots of real rim attempts. Hold strength heavy-but-brief, keep the gentle cut.",
+      "tag": "load the spring",
+      "focus": "Re-ramp done — now load it. Reactive plyo comes online (depth jumps, approach jumps) on fresh CNS, heavy-but-brief strength, and real rim attempts start. This is the week that builds the inches. Resume a gentle cut (~0.5 lb/wk) — lighter = higher.",
       "days": [
         { "d": "Mon", "sessions": [ { "sport": "lower", "title": "Max strength — brief", "detail": "Heavy squat/trap-bar 4×3, low volume · step-downs", "effort": "heavy", "dur": "35 min" } ] },
         { "d": "Tue", "sessions": [
@@ -240,11 +245,11 @@
     },
     {
       "n": 9,
-      "block": "Dunk Peak",
+      "block": "Peak 1 → Dec 31",
       "monday": "2026-12-21",
       "stepback": false,
-      "tag": "peak",
-      "focus": "Sharpest window — fully rested CNS, leanest bodyweight. Prioritize max-intent attempts. Pull back volume if legs feel flat; freshness wins.",
+      "tag": "sharpen for the crack",
+      "focus": "Sharpen into the Dec 31 crack — fully rested CNS, leanest bodyweight. Cut volume, keep intent max. Prioritize fresh full-approach attempts. Pull back if legs feel flat; freshness wins. Dec 31 is a real attempt, not the final word.",
       "days": [
         { "d": "Mon", "sessions": [ { "sport": "lower", "title": "Max strength — brief", "detail": "Heavy squat/trap-bar 3×3 (potentiation only) · step-downs", "effort": "heavy", "dur": "30 min" } ] },
         { "d": "Tue", "sessions": [
@@ -260,11 +265,11 @@
     },
     {
       "n": 10,
-      "block": "Dunk Peak",
+      "block": "🏀 Dec 31 Crack",
       "monday": "2026-12-28",
       "stepback": false,
-      "tag": "🏀 deadline week · Dec 31",
-      "focus": "Deadline Dec 31. Fully fresh — minimal fatigue, max intent. Re-test vertical vs baseline. Warm up well, full approach, keep attempting. Go get it.",
+      "tag": "🏀 first attempt · Dec 31",
+      "focus": "The Dec 31 crack. Fully fresh — minimal fatigue, max intent. Re-test vertical vs baseline. Warm up well, full approach, keep attempting. Hit it → done early. Miss it → no drama, that's what Jan 21 is for; roll straight into the January push.",
       "days": [
         { "d": "Mon", "sessions": [ { "sport": "jump", "title": "Light primer (fresh)", "detail": "A few trap-bar jumps + 3–4 max approach jumps, then stop — prime, don't fatigue", "effort": "fresh", "dur": "20 min" } ] },
         { "d": "Tue", "sessions": [ { "sport": "mobility", "title": "Mobility + strides", "detail": "Easy movement + 4×20s strides — stay loose", "effort": "easy", "dur": "20 min" } ] },
@@ -272,7 +277,79 @@
         { "d": "Thu", "sessions": [ { "sport": "court", "title": "🏀 DUNK ATTEMPT — Dec 31", "detail": "Warm up fully. Re-test reach + max touch. Full approach, max intent, keep going until you get it.", "effort": "max", "dur": "—" } ] },
         { "d": "Fri", "sessions": [ { "sport": "rest", "title": "Rest", "detail": "Hit it? Celebrate. Not yet? Keep attempting — deadline is soft.", "effort": "—", "dur": "—" } ] },
         { "d": "Sat", "sessions": [ { "sport": "court", "title": "Attempts / consolidate", "detail": "If hit: keep touching rim to retain the skill. If not: more fresh attempts.", "effort": "—", "dur": "—" } ] },
-        { "d": "Sun", "sessions": [ { "sport": "rest", "title": "Rest → Block 2", "detail": "Next: Marathon PR build. Ease running volume up.", "effort": "—", "dur": "—" } ] }
+        { "d": "Sun", "sessions": [ { "sport": "rest", "title": "Rest", "detail": "Hit it? Keep touching rim to hold the skill, ease toward Block 2. Not yet? Recover — the Jan push starts tomorrow.", "effort": "—", "dur": "—" } ] }
+      ]
+    },
+    {
+      "n": 11,
+      "block": "Re-Intensify",
+      "monday": "2027-01-04",
+      "stepback": true,
+      "tag": "back on the gas",
+      "focus": "If Dec 31 came, this is victory-lap maintenance + the start of Block 2. If not: short reset after the holiday, then re-load the spring. Strength back up, reactive plyo crisp, approach attempts twice this week. Don't grind — rebuild sharpness.",
+      "days": [
+        { "d": "Mon", "sessions": [
+          { "sport": "lower", "title": "Lower strength — re-load", "detail": "Back squat 4×4 (heavier again) · RDL 3×8 · Bulgarian split squat 3×8/leg · calf raise 3×12 · step-downs", "effort": "heavy", "dur": "45 min" }
+        ] },
+        { "d": "Tue", "sessions": [
+          { "sport": "plyo", "title": "Reactive plyo (fresh)", "detail": "Depth jumps 4×3 · approach jumps to a target 5×3 · broad jumps 3×4", "effort": "fresh", "dur": "30 min" },
+          { "sport": "court", "title": "Rim attempts", "detail": "Full approach, max intent — real tries at the rim", "effort": "—", "dur": "20 min" }
+        ] },
+        { "d": "Wed", "sessions": [
+          { "sport": "upper", "title": "Upper — push/pull", "detail": "Bench 4×6 · pull-up 4×6 · OHP 3×8 · row 3×8 · arms/delts", "effort": "—", "dur": "40 min" },
+          { "sport": "run", "title": "Easy run", "detail": "Cardio base — keep it easy, legs stay fresh for jumps", "effort": "Z2", "dur": "25–30 min" }
+        ] },
+        { "d": "Thu", "sessions": [
+          { "sport": "jump", "title": "Power day (fresh)", "detail": "Trap-bar jumps 5×3 · single-leg box jumps 3×4/leg · bounds 3×20m", "effort": "fresh", "dur": "30 min" }
+        ] },
+        { "d": "Fri", "sessions": [ { "sport": "rest", "title": "Rest / mobility", "detail": "Freshness is the whole game now", "effort": "—", "dur": "—" } ] },
+        { "d": "Sat", "sessions": [
+          { "sport": "court", "title": "Dunk practice", "detail": "Approach reps · full-intent rim attempts · ball control at the rim", "effort": "—", "dur": "45 min" },
+          { "sport": "run", "title": "Short speed", "detail": "Strides or 4–5×150m — keep the legs sharp, not tired", "effort": "hard", "dur": "25 min" }
+        ] },
+        { "d": "Sun", "sessions": [ { "sport": "rest", "title": "Rest", "detail": "", "effort": "—", "dur": "—" } ] }
+      ]
+    },
+    {
+      "n": 12,
+      "block": "Peak 2",
+      "monday": "2027-01-11",
+      "stepback": false,
+      "tag": "sharpen again",
+      "focus": "Second peak building to Jan 21. Heavy-but-brief strength for potentiation, reactive plyo on fresh CNS, lots of max-intent full-approach attempts. Leanest, sharpest window yet. Cut volume if legs feel flat.",
+      "days": [
+        { "d": "Mon", "sessions": [ { "sport": "lower", "title": "Max strength — brief", "detail": "Heavy squat/trap-bar 4×3 (~85–90%), low volume · step-downs", "effort": "heavy", "dur": "35 min" } ] },
+        { "d": "Tue", "sessions": [
+          { "sport": "plyo", "title": "Reactive plyo (fresh)", "detail": "Depth jumps 4×3 · approach jumps to target 5×3 · pogos", "effort": "fresh", "dur": "30 min" },
+          { "sport": "court", "title": "Rim attempts", "detail": "Full approach, max intent", "effort": "—", "dur": "20 min" }
+        ] },
+        { "d": "Wed", "sessions": [
+          { "sport": "upper", "title": "Upper — maintenance", "detail": "Pull-up 3×6 · OHP 3×6 · row 3×8", "effort": "—", "dur": "25 min" },
+          { "sport": "mobility", "title": "Mobility + easy jog", "detail": "Optional easy 20–30 min", "effort": "Z2", "dur": "20 min" }
+        ] },
+        { "d": "Thu", "sessions": [ { "sport": "jump", "title": "Power day (fresh)", "detail": "Trap-bar jumps 5×3 · single-leg box jumps · bounds — then stop fresh", "effort": "fresh", "dur": "30 min" } ] },
+        { "d": "Fri", "sessions": [ { "sport": "rest", "title": "Rest / mobility", "detail": "", "effort": "—", "dur": "—" } ] },
+        { "d": "Sat", "sessions": [
+          { "sport": "court", "title": "Dunk practice — go for it", "detail": "Warm, fresh, full approach — real attempts at the rim", "effort": "—", "dur": "45 min" }
+        ] },
+        { "d": "Sun", "sessions": [ { "sport": "rest", "title": "Rest", "detail": "", "effort": "—", "dur": "—" } ] }
+      ]
+    },
+    {
+      "n": 13,
+      "block": "🏀 Jan 21 — Hard Line",
+      "monday": "2027-01-18",
+      "stepback": false,
+      "tag": "🏀 hard deadline · Jan 21",
+      "focus": "Hard deadline Jan 21. Prime, don't fatigue. Fully fresh legs, max intent, warm up thoroughly, full approach. Re-test reach + max touch vs baseline. This is the line — go get it.",
+      "days": [
+        { "d": "Mon", "sessions": [ { "sport": "jump", "title": "Light primer (fresh)", "detail": "A few trap-bar jumps + 3–4 max approach jumps, then stop — prime, don't fatigue", "effort": "fresh", "dur": "20 min" } ] },
+        { "d": "Tue", "sessions": [ { "sport": "mobility", "title": "Mobility + strides", "detail": "Easy movement + 4×20s strides — stay loose", "effort": "easy", "dur": "20 min" } ] },
+        { "d": "Wed", "sessions": [ { "sport": "court", "title": "Light touch + rest", "detail": "A few easy approach touches to stay grooved, then rest. Fresh legs for Thu.", "effort": "easy", "dur": "15 min" } ] },
+        { "d": "Thu", "sessions": [ { "sport": "rest", "title": "Rest", "detail": "Full freshness before the attempt", "effort": "—", "dur": "—" } ] },
+        { "d": "Fri", "sessions": [ { "sport": "court", "title": "🏀 DUNK ATTEMPT — Jan 21", "detail": "Warm up fully. Re-test reach + max touch. Full approach, max intent — keep going until you get it.", "effort": "max", "dur": "—" } ] },
+        { "d": "Sat", "sessions": [ { "sport": "court", "title": "Attempts / consolidate", "detail": "Got it: keep touching rim to retain the skill. Not yet: more fresh attempts — you're right there.", "effort": "—", "dur": "—" } ] },
+        { "d": "Sun", "sessions": [ { "sport": "rest", "title": "Rest → Block 2", "detail": "Dunk block closes. Next: Marathon PR build — ease running volume up, keep 1 jump session/wk to hold the hops.", "effort": "—", "dur": "—" } ] }
       ]
     }
   ],

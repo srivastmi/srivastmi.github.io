@@ -140,14 +140,14 @@
 
       // Countdown to deadline
       const days=Math.ceil((deadline-TODAY)/864e5);
-      document.getElementById('countdown').innerHTML=days>0?`<strong>${days} days</strong> to the Dec 31 deadline · ${esc(m.deadline_note)}`:'Deadline passed 🏀';
+      document.getElementById('countdown').innerHTML=days>0?`<strong>${days} days</strong> to ${esc(m.deadline_label||'the deadline')} · ${esc(m.deadline_note)}`:'Deadline passed 🏀';
 
       // Goal stats
       document.getElementById('goal-stats').innerHTML=
         `<div class="rs"><div class="v">10-ft rim</div><div class="l">Goal: Dunk</div></div>`+
         `<div class="rs"><div class="v">${esc(m.current)}</div><div class="l">Current</div></div>`+
         `<div class="rs"><div class="v">${esc(m.gap).replace(' running vertical to control a ball over a 10-ft rim','')}</div><div class="l">Gap</div></div>`+
-        `<div class="rs"><div class="v">Dec 31</div><div class="l">Deadline</div></div>`;
+        `<div class="rs"><div class="v">${esc(m.deadline_short||'—')}</div><div class="l">Hard target</div></div>`;
 
       // Threads (instead of HR zones)
       document.getElementById('threads').innerHTML=(m.threads||[]).map(t=>`<span class="zone-chip"><b>&bull;</b> ${esc(t)}</span>`).join('');
