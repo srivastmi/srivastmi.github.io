@@ -491,13 +491,13 @@
    "name": "Block 3 \u2014 Ironman California Build",
    "start": "2027-05-16",
    "end": "2027-10-31",
-   "priority": "IRONMAN California (Oct 2027) \u2014 flat, fast, local",
+   "priority": "IRONMAN California (Oct 2027) \u2014 REGISTERED \u2705 \u2014 flat, fast, local",
    "tagline": "Long-course endurance \u2014 bike-heavy (knee-friendly). The spring marathon fitness carries the IM run. Apply the two Napa lessons: pace the bike by HR (not ego) and take \u2265500 mg sodium/hr.",
    "focus": [
     "Rebuild swim + bike (both detrain slowly / return fast); long bike is the anchor.",
     "Brick work; dial in pacing by HR and a sodium-adequate fuel plan.",
     "Run volume stays moderate off the marathon base \u2014 protects the knee.",
-    "IRONMAN California late Oct 2027 (Texas Apr 2027 sold out)."
+    "IRONMAN California, late Oct 2027 — registered and locked."
    ],
    "week": [
     {
@@ -728,12 +728,12 @@
    "note": "Serves the dunk AND calisthenics (strength-to-weight). Maintain thereafter."
   },
   {
-   "name": "Full Ironman",
+   "name": "IRONMAN California",
    "thread": "endurance",
    "target": "Complete 140.6",
-   "timeline": "Oct 2027",
+   "timeline": "Oct 2027 \u2014 REGISTERED",
    "status": "confirmed",
-   "note": "Leaning IRONMAN California (Oct 2027) \u2014 flat, fast, local. IRONMAN Texas (Apr 2027) is sold out. Decision locked at the Dec/Jan checkpoint. Bike-heavy = knee-friendly."
+   "note": "\u2705 Registered. Flat, fast, local; wetsuit-legal current-assisted river swim. Bike-heavy = knee-friendly. Build starts ~May 2027 after the spring marathon \u2014 which moves up to Mar/Apr for a clean handoff. Peak ~15\u201320 hrs/wk; the long ride (5\u20136 hr) is the anchor. Apply the two Napa lessons: pace the bike by HR, \u2265500 mg sodium/hr."
   },
   {
    "name": "Sub-3:29 marathon",
@@ -741,7 +741,7 @@
    "target": "7:59/mi or faster",
    "timeline": "Spring 2027 (Block 2)",
    "status": "queued",
-   "note": "The marathon PR build. Off the 3:53 comeback + a 5:36 mile, sub-3:40 is very reachable, sub-3:30 a stretch. Feeds the Ironman."
+   "note": "The marathon PR build. Off the 3:53 comeback + a 5:36 mile, sub-3:40 is very reachable, sub-3:30 a stretch. Race Mar/Apr 2027 (not May) so there's a clean 2–3 wk recovery before the IM build — the peaked run fitness then carries the Ironman run. Not a sub-3 year; that waits for a dedicated build."
   },
   {
    "name": "Sub-5:00 mile",
